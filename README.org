@@ -4,7 +4,7 @@ Command-line options parser system for Common Lisp
 
 |---------+-------------------------------------------|
 | source  | git:https://github.com/dnaeon/clingon.git |
-| commit  | e7e936b                                   |
+| commit  | 0dac242                                   |
 | systems | clingon                                   |
 |---------+-------------------------------------------|
  
